@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Figure Craft"
+  short_description: "Build exact publication-ready Python scientific figures"
+  default_prompt: "Use $craft-scientific-figures to redesign this scientific figure for an IEEE journal."

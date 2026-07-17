@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Review: General"
+  short_description: "Verified reviews for any research field"
+  default_prompt: "Use $literature-review-general to plan and execute a rigorous, source-verified literature review in any field."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Numerical Simulation"
+  short_description: "Run reproducible simulations and scientific plots"
+  default_prompt: "Use $numerical-simulation to run a reproducible NumPy/SciPy simulation from raw data and produce publication-ready graphs."

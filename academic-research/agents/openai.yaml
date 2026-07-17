@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Research"
+  short_description: "Rigorous academic research workflows"
+  default_prompt: "Use this skill to support rigorous academic research workflows, including literature discovery, paper triage, reading notes, synthesis, citation hygiene, and reproducible research planning."

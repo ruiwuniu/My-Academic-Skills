@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Academic Writing"
+  short_description: "Human, evidence-bound academic prose"
+  default_prompt: "Use $human-academic-writing to revise this academic passage so it reads human, precise, and evidence-bound."

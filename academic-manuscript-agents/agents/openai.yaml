@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Manuscript Agents"
+  short_description: "Coordinate scholarly manuscript revision agents"
+  default_prompt: "Use $academic-manuscript-agents to coordinate a read-only academic manuscript revision with specialist sub-agents."

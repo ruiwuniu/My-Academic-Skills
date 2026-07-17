@@ -1,0 +1,6 @@
+interface:
+  display_name: "Literature Review: Complex Networks"
+  short_description: "Verified reviews for network science fields"
+  default_prompt: "Use $literature-review-complex-networks to plan and execute a rigorous, source-verified literature review."
+policy:
+  allow_implicit_invocation: true

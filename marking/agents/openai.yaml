@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marking"
+  short_description: "Grade assignments with rubrics and sheets"
+  default_prompt: "Use $marking to grade this assignment folder with the course criteria and grade sheet."

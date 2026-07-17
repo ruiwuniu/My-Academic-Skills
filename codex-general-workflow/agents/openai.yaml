@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex General Workflow"
+  short_description: "Plan, delegate, verify, and synthesize complex tasks."
+  default_prompt: "Use $codex-general-workflow to structure this complex task with decomposition, verification, and a clear completion gate."
+
+policy:
+  allow_implicit_invocation: true

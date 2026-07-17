@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mathematical Reasoning"
+  short_description: "Verify mathematical arguments and guide rigorous derivations."
+  default_prompt: "Help me verify this mathematical material and guide the derivation step by step."
