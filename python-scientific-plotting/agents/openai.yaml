@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Scientific Plotting"
+  short_description: "Publication-ready and interactive scientific plots"
+  default_prompt: "Use $python-scientific-plotting to create a publication-ready scientific figure from my data."
